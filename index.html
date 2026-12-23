@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sharwari Devhare | Aspiring Data Analyst & Data Scientist</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <nav class="navbar">
+    <a href="#home" class="brand" id="nav-name">Sharwari Devhare</a>
+    <div class="nav-right">
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Technical Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="theme-toggle" class="theme-btn" title="Switch Day / Night Mode">🌙</button>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">☰</button>
+    </div>
+  </nav>
+
+  <!-- 1. Home (Starting Section) -->
+  <header id="home" class="hero section-cream">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="pill-badge" id="hero-academic">B.Tech Artificial Intelligence and Data Science Student</span>
+        <h1 id="hero-name">Sharwari Devhare</h1>
+        <h2 class="role-title" id="hero-title">Aspiring Data Analyst & Data Scientist</h2>
+        <p class="headline" id="hero-headline">"Transforming Data Into Insights Through Analytics and Intelligent Solutions."</p>
+        <p class="location-tag">📍 <span id="hero-location">Nagpur, Maharashtra, India</span></p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Explore Projects</a>
+          <a id="hero-resume-btn" href="assets/resume.pdf" target="_blank" class="btn btn-soft">Download Resume</a>
+          <a href="https://github.com/sharwaridevhare" id="hero-github-btn" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
+          <a href="https://linkedin.com/in/sharwari-devhare" id="hero-linkedin-btn" target="_blank" rel="noopener noreferrer" class="btn btn-outline">LinkedIn</a>
+        </div>
+      </div>
+      <div class="hero-photo-wrap">
+        <img id="hero-photo" src="assets/photo2.png" alt="Sharwari Devhare" />
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. About Me -->
+  <section id="about" class="section section-sage">
+    <div class="container about-grid">
+      <div class="about-photo-wrap">
+        <img id="about-photo" src="assets/photo1.png" alt="Sharwari Devhare Portrait" />
+      </div>
+      <div class="about-content">
+        <h2 class="section-title">About Me</h2>
+        <p id="about-intro1">Hello! I'm Sharwari Devhare, an Artificial Intelligence and Data Science engineering student passionate about data analytics, programming, machine learning and technology.</p>
+        <p id="about-intro2">I enjoy exploring datasets, discovering meaningful patterns and developing my technical knowledge to solve real-world problems through data-driven approaches.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Education -->
+  <section id="education" class="section section-cream">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+      <div id="education-list" class="cards-grid three-col">
+        <div class="card">
+          <h3>B.Tech – Artificial Intelligence and Data Science</h3>
+          <p><strong>K.D.K. College of Engineering, Nagpur</strong></p>
+          <p class="card-meta">2024–2028</p>
+        </div>
+        <div class="card">
+          <h3>HSC</h3>
+          <p><strong>Shri Maturdas Mohota Science College</strong></p>
+          <p class="card-meta">Maharashtra State Board</p>
+        </div>
+        <div class="card">
+          <h3>SSC</h3>
+          <p><strong>Jawaharlal Darda Convent</strong></p>
+          <p class="card-meta">Maharashtra State Board</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Technical Skills -->
+  <section id="skills" class="section section-pink">
+    <div class="container">
+      <h2 class="section-title">Technical Skills</h2>
+      <div id="skills-categories" class="skills-grid">
+        <div class="skill-box">
+          <h3>1. Programming</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">C</span>
+            <span class="skill-tag">C++</span>
+            <span class="skill-tag">Java <span class="skill-level">(Basic)</span></span>
+          </div>
+        </div>
+        <div class="skill-box">
+          <h3>2. Data Analysis & Visualization</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">NumPy</span>
+            <span class="skill-tag">Pandas</span>
+            <span class="skill-tag">Matplotlib</span>
+            <span class="skill-tag">Seaborn</span>
+            <span class="skill-tag">Plotly</span>
+            <span class="skill-tag">Power BI</span>
+            <span class="skill-tag">Tableau</span>
+            <span class="skill-tag">Microsoft Excel</span>
+          </div>
+        </div>
+        <div class="skill-box">
+          <h3>3. Machine Learning</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Scikit-learn</span>
+            <span class="skill-tag">Data Preprocessing</span>
+            <span class="skill-tag">Supervised Learning</span>
+            <span class="skill-tag">Unsupervised Learning</span>
+            <span class="skill-tag">Model Evaluation</span>
+          </div>
+        </div>
+        <div class="skill-box">
+          <h3>4. Deep Learning & Neural Networks</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Neural Networks</span>
+            <span class="skill-tag">Deep Learning</span>
+            <span class="skill-tag">PyTorch</span>
+            <span class="skill-tag">TensorFlow</span>
+          </div>
+        </div>
+        <div class="skill-box">
+          <h3>5. Generative AI & Agentic AI</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Generative AI</span>
+            <span class="skill-tag">Large Language Models (LLMs)</span>
+            <span class="skill-tag">Agentic AI</span>
+            <span class="skill-tag">LangChain</span>
+            <span class="skill-tag">Hugging Face</span>
+          </div>
+        </div>
+        <div class="skill-box">
+          <h3>6. MLOps & AI Deployment</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">MLflow</span>
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">AWS SageMaker</span>
+            <span class="skill-tag">Apache Airflow</span>
+          </div>
+        </div>
+        <div class="skill-box">
+          <h3>7. Databases & Developer Tools</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">Jupyter Notebook</span>
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">Git & GitHub</span>
+            <span class="skill-tag">Vercel</span>
+          </div>
+        </div>
+        <div class="skill-box">
+          <h3>8. Web Development</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+            <span class="skill-tag">JavaScript <span class="skill-level">(Basic)</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Projects -->
+  <section id="projects" class="section section-blue">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div id="projects-list" class="cards-grid">
+        <p class="empty-state">Projects are currently being updated.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Certifications -->
+  <section id="certifications" class="section section-cream">
+    <div class="container">
+      <h2 class="section-title">Certifications</h2>
+      <div id="certifications-list" class="cards-grid">
+        <p class="empty-state">Certifications are currently being updated.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Contact (Ending Section) -->
+  <section id="contact" class="section section-sage">
+    <div class="container">
+      <h2 class="section-title">Contact</h2>
+      <div class="contact-cards">
+        <a id="contact-email" href="mailto:sharwaridevhare@gmail.com" class="contact-pill">
+          ✉️ sharwaridevhare@gmail.com
+        </a>
+        <a id="contact-github" href="https://github.com/sharwaridevhare" target="_blank" rel="noopener noreferrer" class="contact-pill">
+          💻 GitHub: sharwaridevhare
+        </a>
+        <a id="contact-linkedin" href="https://linkedin.com/in/sharwari-devhare" target="_blank" rel="noopener noreferrer" class="contact-pill">
+          🔗 LinkedIn: sharwari-devhare
+        </a>
+        <a id="contact-resume" href="assets/resume.pdf" target="_blank" rel="noopener noreferrer" class="contact-pill resume-pill">
+          📄 Download Resume (PDF)
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 <span id="footer-name">Sharwari Devhare</span> • Data Analytics & Data Science Portfolio • <a href="admin.html">Admin</a></p>
+  </footer>
+
+  <script src="js/supabase-config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
